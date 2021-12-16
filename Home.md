@@ -25,7 +25,7 @@ As seen on the image, the project is divided into:
     This layer is comprised of the repositories and there belonging interfaces (located in the Interfaces/IRepositories folder). Where each repository contains queries regarding one model, and it is named \<model-name\>Repository.cs (Here model-name will be the specific model used in the repository).
 - A model layer \
     *The layer containing the entities for the tables* \
-    In the model layer we have all of the entities, which are divided into tables and *join*-tables (located in the Many-to-many folder). The *join*-tables describes a many-to-many relation between two tables, and therefore it only contains to foreignkeys, which together make up the primary key for the *join*-table. 
+    In the model layer we have all of the entities, which are divided into tables and *join*-tables (located in the Many-to-many folder). The *join*-tables describes a many-to-many relation between two tables, and therefore it only contains two foreignkeys, which together make up the primary key for the *join*-table. 
     > For more information about *join*-tables and there relation to normal tables please see [many-to-many in EF Core](https://www.learnentityframeworkcore.com/configuration/many-to-many-relationship-configuration)
 - A DBContext \
     *The file specifying the tables in the database and their relations*
